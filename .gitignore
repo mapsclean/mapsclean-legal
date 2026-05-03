@@ -1,2 +1,2 @@
-*.DS_Store
-Thumbs.db
+.commit_msg.tmp
+*.tmp
